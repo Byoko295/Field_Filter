@@ -1,0 +1,17 @@
+{
+  "bois": ["charpentier", "menuisier", "ébéniste", "scierie", "bûcheron", "charpente", "menuiserie", "boiserie", "parquet", "lambris"],
+  "construction": ["maçon", "maçonnerie", "bâtiment", "gros œuvre", "béton", "ciment", "fondation", "terrassement"],
+  "plomberie": ["plombier", "sanitaire", "chauffage", "tuyauterie", "robinetterie", "installation sanitaire"],
+  "électricité": ["électricien", "électrique", "installation électrique", "câblage", "tableau électrique", "domotique"],
+  "peinture": ["peintre", "décoration", "revêtement", "enduit", "façade", "ravalement"],
+  "toiture": ["couvreur", "couverture", "zinguerie", "charpente", "tuile", "ardoise", "étanchéité"],
+  "jardin": ["paysagiste", "espaces verts", "jardinage", "aménagement paysager", "entretien jardin", "élagage"],
+  "immobilier": ["agence immobilière", "transaction", "location", "vente", "estimation", "gestion locative"],
+  "automobile": ["garage", "mécanique", "carrosserie", "réparation auto", "entretien véhicule", "pneu"],
+  "santé": ["médecin", "cabinet médical", "soins", "thérapie", "kinésithérapeute", "ostéopathe", "infirmier"],
+  "restaurant": ["cuisine", "gastronomie", "traiteur", "chef", "restauration", "brasserie", "bistrot"],
+  "coiffure": ["coiffeur", "salon de coiffure", "esthétique", "beauté", "barbier"],
+  "informatique": ["développeur", "web", "site internet", "logiciel", "maintenance informatique", "réseau"],
+  "assurance": ["courtier", "mutuelle", "prévoyance", "assureur", "protection"],
+  "avocat": ["cabinet d'avocat", "juridique", "droit", "conseil juridique", "contentieux"]
+}
